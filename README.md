@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> ## 📦 本仓库已归档 —— 请到统一仓库下载
+> 本插件已并入 **[Simiely/ae-tools](https://github.com/Simiely/ae-tools)**（`panels/AE-Dashed-Grid-Generator/`），
+> 后续更新与问题修复都在 ae-tools 统一维护，**本仓库只读、不再更新**。
+>
+> 最新版源码：https://github.com/Simiely/ae-tools/tree/main/panels/AE-Dashed-Grid-Generator
+
+---
+
 # AE 虚线网格生成器（共用交接边）
 
 一个 After Effects 2026 的 ScriptUI 面板脚本，一键生成**共用交接边**的虚线网格框（2×2 / 3×3 / 任意 N×M）。
